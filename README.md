@@ -7,3 +7,4 @@ Privacy policies for Android apps by SunnyCrafts. Contact: developer.sunnycrafts
 - [Architecture License](architecture-license/PRIVACY_POLICY.md)
 - [Secure Gallery](secure-gallery/PRIVACY_POLICY.md)
 - [Home Drop](homedrop/PRIVACY_POLICY.md)
+- [CalcForge](calcforge/PRIVACY_POLICY.md)
