@@ -1,6 +1,6 @@
-# My Voice: AI Writing Help (Wordprint): Privacy Policy
+# My Voice: AI Writing Help: Privacy Policy
 
-**App:** My Voice: AI Writing Help, also called Wordprint (Android, package `com.sunnycrafts.wordprint`)
+**App:** My Voice: AI Writing Help (Android, package `com.sunnycrafts.wordprint`)
 **Developer:** Sunny Crafts
 **Contact:** developer.sunnycrafts@gmail.com
 **Effective date:** 2026-11-24
@@ -8,7 +8,7 @@
 
 ## 1. The short version
 
-Wordprint builds a picture of your own writing style on your phone. Your writing, your word list, your style profile, your answers, your voice memos and your settings stay on your phone. The app has no account, no ads, no analytics and no tracking. Its own code makes no network calls and sends nothing. Something leaves your phone only when you choose to share, copy, save or e-mail it.
+My Voice builds a picture of your own writing style on your phone. Your writing, your word list, your style profile, your answers, your voice memos and your settings stay on your phone. The app has no account, no ads, no analytics and no tracking. Its own code makes no network calls and sends nothing. Something leaves your phone only when you choose to share, copy, save or e-mail it.
 
 ## 2. What stays on your phone
 
@@ -26,7 +26,7 @@ The app reads only the text you paste and the files you pick yourself with Andro
 
 ## 4. Your Voice Profile and sharing it with an AI
 
-The Give This to an AI screen creates text containing the instructions, style notes and word list you chose to include (and a few of your own sentences, only if you switch that on). You see it before it goes anywhere. It leaves the phone only when you tap Copy to Clipboard, Share as a Markdown File or Share as Text. Copying puts the text on Android's clipboard, which other apps on your phone may be able to read until it is replaced. Sharing opens Android's share sheet and the text goes to the app you pick (for example an AI chat app). Wordprint does not send it anywhere itself and is not connected to any AI service. What another app or service does with the profile you give it is governed by that app's or service's own terms and privacy policy.
+The Give This to an AI screen creates text containing the instructions, style notes and word list you chose to include (and a few of your own sentences, only if you switch that on). You see it before it goes anywhere. It leaves the phone only when you tap Copy to Clipboard, Share as a Markdown File or Share as Text. Copying puts the text on Android's clipboard, which other apps on your phone may be able to read until it is replaced. Sharing opens Android's share sheet and the text goes to the app you pick (for example an AI chat app). My Voice does not send it anywhere itself and is not connected to any AI service. What another app or service does with the profile you give it is governed by that app's or service's own terms and privacy policy.
 
 ## 5. Microphone and speech
 
@@ -58,7 +58,7 @@ Your information is not sold, rented, shared or used for advertising or profilin
 
 ## 12. Children
 
-Wordprint is a writing tool and is not directed at children. It collects no information from anyone.
+My Voice is a writing tool and is not directed at children. It collects no information from anyone.
 
 ## 13. Your control and deleting your data
 
