@@ -1,6 +1,6 @@
 # Keywise Privacy Policy
 
-Effective date: 22 November 2026. Applies to Keywise version 0.1.0 and later until replaced.
+Effective date: 25 December 2026. Applies to Keywise version 0.3.0 and later until replaced.
 
 ## The short version
 
@@ -8,7 +8,11 @@ Keywise is a free English keyboard from Sunny Crafts. It has no internet permiss
 
 ## What stays on your phone
 
-When you type and commit words, Keywise learns those words and short word pairs to improve suggestions, swipe typing and automatic correction. A new word is kept only as a candidate until you use it several times or choose to keep it. Unused candidates are deleted after 30 days. Keywise does not store whole messages. Nothing is sent to Sunny Crafts or any other service. Incognito mode pauses learning. Learning and suggestions are off in password fields and in editors that ask for no personalized learning. Android cloud backup is off for Keywise.
+When you type and commit words, Keywise learns those words and short word pairs to improve suggestions, swipe typing and automatic correction. A new word is kept only as a candidate until you use it several times or choose to keep it. Unused candidates are deleted after 30 days. Keywise does not store whole messages. Nothing is sent to Sunny Crafts or any other service. Incognito mode pauses learning. Learning is off in password, email and web address fields, and where an app asks the keyboard not to learn. Android cloud backup is off for Keywise. The microphone key switches to your phone's voice typing. That app, not Keywise, handles what you say, under its own privacy policy.
+
+## Clipboard history
+
+Clipboard history is on when you install Keywise. It keeps text you copy while Keywise is your active keyboard, so you can paste it again. The text stays in the app's private storage on your phone and is never sent anywhere. Items you do not pin expire after 1 hour. Keywise deletes them then, or the next time it runs if it was closed. Pinned items stay until you delete them. Keywise does not save text copied in password fields or in Incognito, or text that another app marks as sensitive. Backup files do not include clipboard history. You can turn clipboard history off or clear it on the Privacy page in Keywise.
 
 ## Files you create
 
@@ -24,7 +28,7 @@ Sunny Crafts does not sell or share your typed text or personal vocabulary. Keyw
 
 ## Deleting your data
 
-Use Delete all Keywise data in the app to remove its local data and settings. You can also remove single words or clear your personal dictionary. Uninstalling Keywise removes its private data. Delete saved backup files yourself.
+Use Delete all Keywise data in the app to remove your learned words, clipboard history and settings. You can also remove single words or clear your personal dictionary. Uninstalling Keywise removes its private data. Delete saved backup files yourself.
 
 ## Children
 
