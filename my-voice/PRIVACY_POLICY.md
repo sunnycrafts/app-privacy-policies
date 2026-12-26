@@ -3,7 +3,7 @@
 **App:** My Voice: AI Writing Help (Android, package `com.sunnycrafts.wordprint`)
 **Developer:** Sunny Crafts
 **Contact:** developer.sunnycrafts@gmail.com
-**Effective date:** 2026-11-24
+**Effective date:** 2026-12-26
 **Applies to:** version 2.0.0 and later, until this policy is changed
 
 ## 1. The short version
@@ -15,7 +15,6 @@ My Voice builds a picture of your own writing style on your phone. Your writing,
 - The text you paste and the files you pick, the word list and style profile built from them.
 - The answers you write or speak in Write and Practice, your voice memo recordings and their transcripts, the words you add, and your favorites and lists.
 - Your settings, including the name, picture or emoji you choose in Personalize, and the choices you make for your Voice Profile.
-- The trial and purchase state: whether you bought the app, and the latest date the app has seen (used so that moving the phone's clock back cannot extend the trial). The start of the trial comes from Android's own record of when the app was installed.
 - A small diagnostic log of what the app did (for example "saved a practice answer" or an error type). The log never contains your writing, answers, memos, words, name or picture. It is limited in size and old entries are removed.
 
 All of this is stored in the app's private storage, which other apps cannot read. Android cloud backup and device-to-device transfer are turned off for this app, so nothing is copied to Google Drive or another phone automatically.
@@ -36,9 +35,9 @@ The microphone is used only while you press Record (Voice Memos) or Speak (Speak
 
 If you choose a picture, Android's photo picker gives the app only that one picture. A small 320-pixel copy is kept inside the app and is never part of reports. You can remove it at any time.
 
-## 7. Trial and purchase
+## 7. Price
 
-The first 30 days are a free trial. After that, a one-time purchase through Google Play unlocks the app for good; there is no subscription. Google Play handles the payment and the purchase record under Google's own privacy policy. The app stores only whether you purchased. For the purchase, the Google Play Billing library adds the INTERNET, ACCESS_NETWORK_STATE and BILLING permissions to the app; the app's own code does not use them to send your writing or your data. The Billing library itself talks to Google Play for the purchase and may send Google technical information about that connection, under Google's own privacy policy. After the trial ends, Check, Write, Practice, Memos and the Profile pages need the purchase; your own data, exports, settings and this policy stay open.
+From version 2.1.1 the app is free. There is no purchase, no subscription and no ads, and the app has no internet permission. Earlier test versions had a 30-day trial and a one-time purchase through Google Play, and had internet and billing permissions for that purchase only.
 
 ## 8. Problem reports and suggestions
 
