@@ -12,4 +12,6 @@ The app needs Shizuku, a separate app that you start and control. With your perm
 
 It reads the names of the apps you can open, so you can pick one, and the current ring mode and Do not disturb setting, so a press can switch them. None of this leaves your phone.
 
+Some phones have their own action for the key. The app reads that one setting. It changes it only when you use the switch on the home screen. It keeps the old value on your phone, so the switch can put it back. Put it back before you uninstall the app, if you want the old action.
+
 Contact: use the developer e-mail shown on the Google Play listing.
