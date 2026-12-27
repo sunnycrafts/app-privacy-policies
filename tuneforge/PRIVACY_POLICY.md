@@ -1,12 +1,12 @@
 # TuneForge privacy policy
 
-Effective date: 26 December 2026. Developer: Sunny Crafts.
+Effective date: 27 December 2026. Developer: Sunny Crafts.
 
 TuneForge does not collect, send or share any data.
 
 It has no internet permission, no account, no ads and no tracking.
 
-It reads only the files you pick or share to it. It never changes them. New files are written to Music/TuneForge on your phone.
+It reads the files you pick or share to it, and never changes them. If you allow it to read audio, it also lists the songs on your phone inside the app. This is optional. New files are written to Music/TuneForge, and ringtones to Ringtones/TuneForge, on your phone.
 
 It keeps your settings and a short log of events and errors inside the app. The log holds no file names. Uninstalling the app removes both. Files you saved stay in your Music folder.
 
