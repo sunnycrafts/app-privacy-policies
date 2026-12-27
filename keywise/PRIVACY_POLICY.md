@@ -1,6 +1,6 @@
 # SwipeInk Privacy Policy
 
-Effective date: 27 December 2026. Written for version 0.4.0. It also covers earlier versions, called Keywise, which have fewer features.
+Effective date: 28 December 2026. Written for version 0.4.0. It also covers earlier versions, called Keywise, which have fewer features.
 
 ## The short version
 
@@ -20,7 +20,7 @@ If you use a password manager, it can show its own suggestions above the keys. A
 
 ## Tap test
 
-The tap test is optional. It saves only which key it asked for and how far off your tap was. The result stays on your phone. You can delete it on the Tap test page or with Delete all data.
+The tap test is optional. It saves only which key it asked for and how far off your tap was. The result stays on your phone. If you turn on Adapt swipes, the keyboard uses it on your phone to aim your swipes. You can delete it on the Tap test page or with Delete all data.
 
 ## Files you create
 
