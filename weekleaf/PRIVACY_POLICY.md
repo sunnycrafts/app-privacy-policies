@@ -1,6 +1,6 @@
 # Weekleaf privacy policy
 
-Weekleaf is made by Sunny Crafts. Last updated: 26 December 2026, for version 0.2.0.
+Weekleaf is made by Sunny Crafts. Last updated: 1 January 2027, for version 0.3.0.
 
 Weekleaf does not send any data to the developer. It has no account, no ads and no tracking.
 
