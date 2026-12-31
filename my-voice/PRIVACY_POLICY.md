@@ -14,7 +14,7 @@ My Voice builds a picture of your own writing style on your phone. Your writing,
 
 - The text you paste and the files you pick, the word list and style profile built from them.
 - The answers you write or speak in Write and Practice, your voice memo recordings and their transcripts, the words you add, and your favorites and lists.
-- Your settings, including the name, picture or emoji you choose in Personalize, and the choices you make for your Voice Profile.
+- Your settings, including the name, picture or emoji you choose under More > Look, and the choices you make for your Voice Profile.
 - A small diagnostic log of what the app did (for example "saved a practice answer" or an error type). The log never contains your writing, answers, memos, words, name or picture. It is limited in size and old entries are removed.
 
 All of this is stored in the app's private storage, which other apps cannot read. Android cloud backup and device-to-device transfer are turned off for this app, so nothing is copied to Google Drive or another phone automatically.
@@ -25,7 +25,7 @@ The app reads only the text you paste and the files you pick yourself with Andro
 
 ## 4. Your Voice Profile and sharing it with an AI
 
-The Give This to an AI screen creates text containing the instructions, style notes and word list you chose to include (and a few of your own sentences, only if you switch that on). You see it before it goes anywhere. It leaves the phone only when you tap Copy to Clipboard, Share as a Markdown File or Share as Text. Copying puts the text on Android's clipboard, which other apps on your phone may be able to read until it is replaced. Sharing opens Android's share sheet and the text goes to the app you pick (for example an AI chat app). My Voice does not send it anywhere itself and is not connected to any AI service. What another app or service does with the profile you give it is governed by that app's or service's own terms and privacy policy.
+The Give to AI screen creates text containing the instructions, style notes and word list you chose to include (and a few of your own sentences, only if you switch that on). You see it before it goes anywhere. It leaves the phone only when you tap Copy for my AI, Share as a Markdown File or Share as Text. Copying puts the text on Android's clipboard, which other apps on your phone may be able to read until it is replaced. Sharing opens Android's share sheet and the text goes to the app you pick (for example an AI chat app). My Voice does not send it anywhere itself and is not connected to any AI service. What another app or service does with the profile you give it is governed by that app's or service's own terms and privacy policy.
 
 ## 5. Microphone and speech
 
@@ -61,7 +61,7 @@ My Voice is a writing tool and is not directed at children. It collects no infor
 
 ## 13. Your control and deleting your data
 
-You can delete any answer, memo, piece of writing or added word, erase everything at once with **Me > Settings > Erase Phone Data** (it offers to share a copy first), or uninstall the app. Uninstalling, or clearing the app's storage in Android settings, deletes everything the app stored on the phone. Files, text and profiles you copied, saved or shared elsewhere stay where you put them. To have an e-mail you sent deleted, write to developer.sunnycrafts@gmail.com.
+You can delete any answer, memo, piece of writing or added word, erase everything at once with **More > Settings > Erase Phone Data** (it offers to share a copy first), or uninstall the app. Uninstalling, or clearing the app's storage in Android settings, deletes everything the app stored on the phone. Files, text and profiles you copied, saved or shared elsewhere stay where you put them. To have an e-mail you sent deleted, write to developer.sunnycrafts@gmail.com.
 
 ## 14. Security
 
@@ -69,7 +69,7 @@ Files are written safely so that a crash cannot leave a half-written file; a dam
 
 ## 15. Changes to this policy
 
-If this policy changes, the new version comes with an app update, is shown in the app (**Me > Privacy Policy**) and on its web page, with a new effective date.
+If this policy changes, the new version comes with an app update, is shown in the app (**More > Privacy Policy**) and on its web page, with a new effective date.
 
 ## 16. Contact
 
