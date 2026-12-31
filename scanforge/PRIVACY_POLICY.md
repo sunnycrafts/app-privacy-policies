@@ -1,7 +1,7 @@
 # Leafbind privacy policy
 
 Developer: Sunny Crafts. Contact: developer.sunnycrafts@gmail.com.
-Effective date: 2026-12-14. Applies to Leafbind 0.1.0 and later until changed.
+Effective date: 2027-01-01. Applies to Leafbind 0.1.0 and later until changed.
 
 ## Summary
 Leafbind collects no personal data and shares none. It has no internet permission, no account, no ads and no analytics.
@@ -9,7 +9,7 @@ Leafbind collects no personal data and shares none. It has no internet permissio
 ## What stays on your phone
 - Images you pick are read through Android's file picker. Leafbind does not change or move them.
 - While it builds the PDF, Leafbind keeps a temporary copy in the app's private storage and removes it when saving finishes or is cancelled.
-- The light or dark setting and a small activity log stay on the phone. The log holds simple events such as "PDF saved". It never holds file names or page content.
+- The light or dark setting, the font choice and a small activity log stay on the phone. The log holds simple events such as "PDF saved". It never holds file names or page content.
 
 ## What leaves the app, only when you choose
 - Save PDF writes the PDF to the place you pick in Android's file picker.
