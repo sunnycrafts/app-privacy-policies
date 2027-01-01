@@ -1,6 +1,6 @@
 # SwipeInk Privacy Policy
 
-Effective date: 28 December 2026. Written for version 0.4.0. It also covers earlier versions, called Keywise, which have fewer features.
+Effective date: 2 January 2027. Written for version 0.5.0. It also covers earlier versions, including those called Keywise, which have fewer features.
 
 ## The short version
 
@@ -13,6 +13,8 @@ When you type and commit words, SwipeInk learns those words and short word pairs
 ## Clipboard history
 
 Clipboard history is on when you install SwipeInk. It keeps text you copy while SwipeInk is your active keyboard, so you can paste it again. The text stays in the app's private storage on your phone and is never sent anywhere. It keeps up to 20 recent items. Items you do not pin expire after 1 hour. SwipeInk deletes them then, or the next time it runs if it was closed. Pinned items stay until you delete them. SwipeInk does not save text copied in password fields or in Incognito, or text that another app marks as sensitive. Backup files do not include clipboard history. When you choose Copy on an item, SwipeInk puts that text on the Android clipboard again. Other apps and services that you allow to use the clipboard, such as Microsoft Phone Link, can then read or share it under their own policies. You can turn clipboard history off or clear it on the Privacy page in SwipeInk.
+
+From version 0.5.0, a Paste button can appear above the keys after you copy text while SwipeInk is on screen. It shows the start of that text for up to 45 seconds. SwipeInk reads the clipboard for this on your phone only and sends it nowhere, because it has no internet permission. The button is not offered in password fields, in Incognito, where an app asks the keyboard not to learn, or for text marked as sensitive. It is off when clipboard history is off.
 
 ## Password manager suggestions
 
